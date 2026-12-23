@@ -5,12 +5,6 @@
   },
   "myctmlib": {
     "enableBeeGuiJsonModels": true,
-    "beeGuiColors": {
-      "dark": {
-        "drone_slot": "#1D2029",
-        "queen_slot": "#1D2029"
-      }
-    },
     "enableKubaTechJsonModels": {
       "mega_industrial_apiary": true
     }
