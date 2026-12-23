@@ -4,6 +4,7 @@
     "description": "§bModrenity-GTNH-DARK-UI-v1.2.1"
   },
   "myctmlib": {
+    "enableBeeGuiJsonModels": true,
     "beeGuiColors": {
       "dark": {
         "drone_slot": "#1D2029",
